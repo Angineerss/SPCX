@@ -1,0 +1,163 @@
+{
+  "top_features_by_gain": [
+    {
+      "feature": "midquote_return",
+      "gain": 0.002108009299263358,
+      "gain_share": 0.10413292042510171,
+      "weight": 37.0
+    },
+    {
+      "feature": "depth_imbalance_last",
+      "gain": 0.0009590887930244207,
+      "gain_share": 0.04737774022131652,
+      "weight": 3.0
+    },
+    {
+      "feature": "trade_volume_lag2",
+      "gain": 0.0009331433102488518,
+      "gain_share": 0.04609606708344027,
+      "weight": 1.0
+    },
+    {
+      "feature": "bid_size_last",
+      "gain": 0.0009012827649712563,
+      "gain_share": 0.04452219754346643,
+      "weight": 5.0
+    },
+    {
+      "feature": "midquote_range",
+      "gain": 0.000836457300465554,
+      "gain_share": 0.04131990382528811,
+      "weight": 5.0
+    },
+    {
+      "feature": "quote_count_lag2",
+      "gain": 0.0008218169095925987,
+      "gain_share": 0.040596687538576946,
+      "weight": 8.0
+    },
+    {
+      "feature": "midquote_return_lag1",
+      "gain": 0.0008154051029123366,
+      "gain_share": 0.04027995261949941,
+      "weight": 25.0
+    },
+    {
+      "feature": "relative_spread_mean_lag1",
+      "gain": 0.0008066983427852392,
+      "gain_share": 0.039849849982005206,
+      "weight": 1.0
+    },
+    {
+      "feature": "quote_count_lag5",
+      "gain": 0.0007077129557728767,
+      "gain_share": 0.0349601004763421,
+      "weight": 1.0
+    },
+    {
+      "feature": "midquote_return_lag5",
+      "gain": 0.000632566399872303,
+      "gain_share": 0.031247958253559013,
+      "weight": 4.0
+    },
+    {
+      "feature": "trade_count",
+      "gain": 0.0006276760250329971,
+      "gain_share": 0.031006380090612427,
+      "weight": 7.0
+    },
+    {
+      "feature": "trade_return_lag5",
+      "gain": 0.0006274704355746508,
+      "gain_share": 0.030996224238494647,
+      "weight": 1.0
+    },
+    {
+      "feature": "quoted_spread_mean_lag1",
+      "gain": 0.0006113560521043837,
+      "gain_share": 0.030200194632650272,
+      "weight": 3.0
+    },
+    {
+      "feature": "trade_count_lag5",
+      "gain": 0.0005325796082615852,
+      "gain_share": 0.02630874066187261,
+      "weight": 1.0
+    },
+    {
+      "feature": "trade_return_lag1",
+      "gain": 0.0005188029026612639,
+      "gain_share": 0.02562818930543427,
+      "weight": 2.0
+    }
+  ],
+  "directional_accuracy": {
+    "mean_xgb": 0.5668147299353444,
+    "mean_persistence": 0.37088754814201663,
+    "mean_zero": 0.0,
+    "folds_beat_persistence": 5,
+    "n_folds": 5,
+    "folds": [
+      {
+        "fold": 1,
+        "test_session": "2026-07-29",
+        "n_test_nonzero": 383,
+        "trees": 42,
+        "xgb_dir_acc": 0.5456919060052219,
+        "persistence_dir_acc": 0.45691906005221933,
+        "zero_dir_acc": 0.0,
+        "xgb_pred_nonzero_rate": 1.0,
+        "actual_up_rate": 0.5013054830287206,
+        "beat_persistence_dir": true
+      },
+      {
+        "fold": 2,
+        "test_session": "2026-07-30",
+        "n_test_nonzero": 386,
+        "trees": 53,
+        "xgb_dir_acc": 0.5414507772020726,
+        "persistence_dir_acc": 0.40932642487046633,
+        "zero_dir_acc": 0.0,
+        "xgb_pred_nonzero_rate": 1.0,
+        "actual_up_rate": 0.45595854922279794,
+        "beat_persistence_dir": true
+      },
+      {
+        "fold": 3,
+        "test_session": "2026-07-31",
+        "n_test_nonzero": 380,
+        "trees": 40,
+        "xgb_dir_acc": 0.55,
+        "persistence_dir_acc": 0.3684210526315789,
+        "zero_dir_acc": 0.0,
+        "xgb_pred_nonzero_rate": 1.0,
+        "actual_up_rate": 0.5,
+        "beat_persistence_dir": true
+      },
+      {
+        "fold": 4,
+        "test_session": "2026-08-03",
+        "n_test_nonzero": 338,
+        "trees": 57,
+        "xgb_dir_acc": 0.6715976331360947,
+        "persistence_dir_acc": 0.25443786982248523,
+        "zero_dir_acc": 0.0,
+        "xgb_pred_nonzero_rate": 1.0,
+        "actual_up_rate": 0.5118343195266272,
+        "beat_persistence_dir": true
+      },
+      {
+        "fold": 5,
+        "test_session": "2026-08-04",
+        "n_test_nonzero": 375,
+        "trees": 12,
+        "xgb_dir_acc": 0.5253333333333333,
+        "persistence_dir_acc": 0.36533333333333334,
+        "zero_dir_acc": 0.0,
+        "xgb_pred_nonzero_rate": 1.0,
+        "actual_up_rate": 0.5386666666666666,
+        "beat_persistence_dir": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+# Secrets / local credentials — never commit
+.env
+.env.*
+env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw Level-1 dumps (regenerate via collect_spcx_l1.py)
+data/alpaca_l1/
+data/alpaca_l1_live/
+data/alpaca_l1_ext/
+
+# Large merged prediction intermediates
+results/predictions/merged_*.csv
+results/predictions_ext/merged_*.csv
+results/predictions/viz_data.json

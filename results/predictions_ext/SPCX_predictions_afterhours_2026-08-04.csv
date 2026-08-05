@@ -1,0 +1,2 @@
+timestamp,midquote_last,pred_next_midquote_return,pred_next_midquote,pred_direction,actual_next_midquote_return,actual_next_midquote,dir_hit
+2026-08-04 16:00:00-04:00,124.765,0.008825096,125.86605907320977,1.0,,,
