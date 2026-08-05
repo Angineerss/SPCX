@@ -1,0 +1,34 @@
+{
+  "n_bars": 1949,
+  "n_sims": 2000,
+  "block_size": 15,
+  "cost_bps": 1.0,
+  "observed": {
+    "total_return": 2.5079488653658637,
+    "mean_bar_pnl": 0.001286787514297517,
+    "std_bar_pnl": 0.005772537207106323,
+    "sharpe_ann": 69.88318196558117,
+    "max_drawdown": -0.057090407651264,
+    "hit_rate": 0.5366854797331965,
+    "n_bars": 1949
+  },
+  "bootstrap": {
+    "mean_total": 2.516850337663007,
+    "std_total": 0.3450730284097347,
+    "p05": 1.9720870582392873,
+    "p50": 2.513397447176485,
+    "p95": 3.109130265366039,
+    "frac_positive": 1.0,
+    "prob_sim_le_observed": 0.491
+  },
+  "permutation_null": {
+    "mean_total": -0.17144694799438082,
+    "std_total": 0.2629434040097948,
+    "p05": -0.5852199272903631,
+    "p50": -0.17730263609062458,
+    "p95": 0.26940298502328347,
+    "frac_positive": 0.257,
+    "p_value_one_sided": 0.0
+  },
+  "note": "Positions = sign(prediction). Block bootstrap resamples PnL paths; permutation null shuffles positions against fixed returns."
+}

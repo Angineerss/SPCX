@@ -1,0 +1,41 @@
+{
+  "n_bars": 1949,
+  "n_sims": 2000,
+  "block_size": 15,
+  "cost_bps": 0.0,
+  "entry_threshold": 0.0013805559294551052,
+  "strategy_stats": {
+    "n_signal_bars": 592,
+    "n_flips": 346,
+    "entry_threshold": 0.0013805559294551052,
+    "pct_in_market": 0.9984607491021037
+  },
+  "observed": {
+    "total_return": 2.7760830128511724,
+    "mean_bar_pnl": 0.001424362756721995,
+    "std_bar_pnl": 0.005757613601700018,
+    "sharpe_ann": 77.5551545733532,
+    "max_drawdown": -0.057730083615713745,
+    "hit_rate": 0.5377116469984607,
+    "n_bars": 1949
+  },
+  "bootstrap": {
+    "mean_total": 2.7844117155105668,
+    "std_total": 0.39845125916811663,
+    "p05": 2.1593130696022005,
+    "p50": 2.777768913208188,
+    "p95": 3.471092932952994,
+    "frac_positive": 1.0,
+    "prob_sim_le_observed": 0.4995
+  },
+  "permutation_null": {
+    "mean_total": -0.02259580950061201,
+    "std_total": 0.25531722209344737,
+    "p05": -0.4309597325530378,
+    "p50": -0.027236306583832474,
+    "p95": 0.4029214728733647,
+    "frac_positive": 0.465,
+    "p_value_one_sided": 0.0
+  },
+  "note": "Position switches to sign(pred) only when abs(pred) > entry_threshold; otherwise previous position is held. Block bootstrap resamples PnL paths; permutation null shuffles positions against fixed returns."
+}

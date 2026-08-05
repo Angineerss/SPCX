@@ -1,0 +1,68 @@
+{
+  "n_sims": 2000,
+  "block_size": 15,
+  "seed": 42,
+  "criterion": "at least one block-bootstrap path has total return <= 0",
+  "last_all_positive": {
+    "cost_bps": 9.75,
+    "obs_total": 0.972323865365858,
+    "obs_max_dd": -0.39172513557158894,
+    "boot_mean": 0.979379525163007,
+    "boot_p05": 0.46949335412609305,
+    "boot_min": 0.0004002226381756846,
+    "frac_positive": 1.0,
+    "n_nonpositive": 0
+  },
+  "first_nonpositive": {
+    "cost_bps": 9.82,
+    "obs_total": 0.9600388653658553,
+    "obs_max_dd": -0.3963171355715892,
+    "boot_mean": 0.967079758663007,
+    "boot_p05": 0.4573119693154412,
+    "boot_min": -0.01200377736182423,
+    "frac_positive": 0.9995,
+    "n_nonpositive": 1
+  },
+  "nearby_integer": [
+    {
+      "cost_bps": 8.0,
+      "obs_total": 1.2794488653658573,
+      "obs_max_dd": -0.27692513557158976,
+      "boot_mean": 1.286873687663007,
+      "boot_p05": 0.765602795584813,
+      "boot_min": 0.3105002226381758,
+      "frac_positive": 1.0,
+      "n_nonpositive": 0
+    },
+    {
+      "cost_bps": 9.0,
+      "obs_total": 1.103948865365858,
+      "obs_max_dd": -0.3425251355715886,
+      "boot_mean": 1.1111627376630067,
+      "boot_p05": 0.5961515267234121,
+      "boot_min": 0.13330022263817576,
+      "frac_positive": 1.0,
+      "n_nonpositive": 0
+    },
+    {
+      "cost_bps": 10.0,
+      "obs_total": 0.9284488653658587,
+      "obs_max_dd": -0.40812513557158875,
+      "boot_mean": 0.935451787663007,
+      "boot_p05": 0.42559728470257935,
+      "boot_min": -0.0438997773618242,
+      "frac_positive": 0.9995,
+      "n_nonpositive": 1
+    },
+    {
+      "cost_bps": 11.0,
+      "obs_total": 0.7529488653658611,
+      "obs_max_dd": -0.4737251355715886,
+      "boot_mean": 0.7597408376630069,
+      "boot_p05": 0.25447888370724364,
+      "boot_min": -0.22109977736182435,
+      "frac_positive": 0.993,
+      "n_nonpositive": 14
+    }
+  ]
+}
